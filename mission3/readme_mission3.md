@@ -20,7 +20,7 @@ The benchmark refresh script runs 200 requests per test, calculates latency stat
 **1. Run remote benchmarks from your laptop terminal:**
 
 ```bash
-python mission3/refresh_benchmark.py remote
+python mission3/refresh_benchmark.py
 ```
 
 This runs:
@@ -38,7 +38,7 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000
 Then execute:
 
 ```bash
-python mission3/refresh_benchmark.py local
+python mission3/refresh_benchmark.py
 ```
 
 This runs the localhost benchmark.

@@ -1,0 +1,25 @@
+
+ESP32-S3 Hardware Benchmark
+===========================
+
+Architecture: 5 -> 32 -> 32 -> 1
+Processor frequency: 240 MHz
+Input:
+Battery voltage: 3.80
+Temperature: 28.00
+Rings per day: 8.00
+WiFi RSSI: -65.00
+Device age: 18.00
+
+Benchmark iterations: 100000
+Total inference time: 3703903 microseconds
+Average inference time: 37.0390 microseconds
+Checksum: 13047372.00
+
+Final varied-input prediction: 132.07 days
+
+Cloud API comparison using original fixed input:
+128.88 days
+
+ESP32 fixed-input prediction:
+128.88 days
